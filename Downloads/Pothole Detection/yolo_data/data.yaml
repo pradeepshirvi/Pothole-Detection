@@ -1,0 +1,7 @@
+names:
+- pothole
+nc: 1
+path: C:\Users\ICYZO\Downloads\Pothole Detection\Downloads\Pothole Detection\yolo_data
+test: images/test
+train: images/train
+val: images/val

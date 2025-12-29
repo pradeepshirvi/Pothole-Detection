@@ -1,0 +1,7 @@
+names:
+- pothole
+nc: 1
+path: D:\Pothole Detection\yolo_data
+test: images/test
+train: images/train
+val: images/val
